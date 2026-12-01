@@ -1,4 +1,4 @@
-use Pizzaria;
+use pizzaria_db;
 
 show tables; -- Mostrar tabelas
 

@@ -19,4 +19,4 @@ SELECT * FROM clientes WHERE nome LIKE 'Ana%';
 -- Como são poucos clientes não há diferença em milisegundos na resposta,
 -- na verdade para poucos clientes o desempenho pode piorar,
 -- irá surtir efeito para milhões de linhas
--- Ponto fraco: índices melhoram o desempenho na consulta, porém pioram no cadastro. 
+-- Ponto fraco: índices melhoram o desempenho na consulta, porém pioram no cadastro;
