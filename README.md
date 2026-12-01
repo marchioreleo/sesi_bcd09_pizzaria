@@ -1,4 +1,4 @@
-# Sistema de Pedidos de Pizzaria — Consultas SQL
+# Banco de dados de uma Pizzaria
 
 ## Descrição
 Atividade prática de banco de dados com o objetivo de cadastrar clientes, gerenciar pedidos, consultar produtos e atualizar informações utilizando comandos SQL.
@@ -34,7 +34,7 @@ Criação de consultas para apresentar:
 Utilização das funções `sum()` e `count()`, juntamente com `group by`, para calcular o valor total dos pedidos e contabilizar as pizzas.
 
 ### 6. Cadastro de nova pizza
-Inclusão da pizza **A moda do chef** no cardápio, com sua descrição e preço de R$ 41,90.
+Criação da nova pizza "A moda do chef" com o valor de R$ 41,90
 
 ### 7. Registro e alteração de pedido
 Registro de um pedido para o cliente Gaspar Oliveira, inicialmente com duas pizzas A moda do chef.
@@ -59,5 +59,3 @@ Posteriormente, o pedido foi atualizado conforme a solicitação do cliente:
 - `create view`: criação de visualizações;
 - `create index`: criação de índices.
 
-
-"# sesi_bcd09_pizzaria" 
